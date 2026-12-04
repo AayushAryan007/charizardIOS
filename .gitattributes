@@ -1,0 +1,6 @@
+# GitHub language stats: count only this project's own scripts.
+# Layout.wlt is a Unity template layout file, not Wolfram Language.
+*.wlt linguist-detectable=false
+Assets/TutorialInfo/** linguist-vendored
+"Assets/Joystick Pack/**" linguist-vendored
+docs/** linguist-documentation
